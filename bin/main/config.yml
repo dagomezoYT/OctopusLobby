@@ -1,0 +1,57 @@
+# Configuración Principal del Lobby
+
+# Configuración del servidor
+bungeecord:
+  enabled: true # Si está en false, los comandos serán ejecutados locamente (ideal para networks pequeñas o single-server)
+
+# Punto de aparición principal (Usa el comando /olobby setspawn dentro del servidor para establecerlo)
+spawn:
+  world: "world"
+  x: 0.5
+  y: 64.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+
+# Sistema de restricción de área (Previene que los jugadores salgan de la zona del lobby)
+max-radius:
+  enabled: true
+  distance: 100 # Radio máximo de bloques desde el spawn antes de ser teletransportado de vuelta
+
+# Mundos donde se aplican las protecciones y los cosméticos del lobby (visibilidad, vuelo)
+lobby-worlds:
+  - "world"
+
+# Protecciones Generales del Mundo de Lobby
+protections:
+  prevent-damage: true
+  prevent-void-death: true # Si caen al vacío, son enviados al spawn
+  void-level: 0.0 # Altura a la que se considera que un jugador ha caído al vacío (Para versiones modernas como 1.18+, puedes poner -64.0)
+  prevent-block-break: true
+  prevent-block-place: true
+  prevent-item-drop: true # Evita pulsar 'Q' o arrastrar el item fuera del inventario
+  prevent-item-pickup: true
+  prevent-inventory-move: true # Evita mover o intercambiar los ítems del hotbar o inventario
+  prevent-weather-change: true # Siempre despejado
+  prevent-hunger: true # Evita perder comida
+  force-gamemode: "ADVENTURE" # Modos: ADVENTURE, SURVIVAL, CREATIVE, SPECTATOR. (Vacio para no forzar)
+  join-heal-feed: true # Curar y rellenar hambre al entrar
+  clear-inventory-on-join: true # Limpia el inventario antes de dar los items del hotbar
+  teleport-on-join: true # Teletransporta al spawn siempre al entrar
+
+# Mensajes de Alerta / Bienvenida al Entrar
+join-messages:
+  enabled: true
+  delay-ticks: 15 # Retraso (en ticks, 20 ticks = 1s) para evitar que otros mensajes lo oculten
+  
+# Configuración de Base de Datos para Ajustes de Perfil
+database:
+  enabled: true # Si es falso, no se usará SQLite ni MySQL (las preferencias no se guardarán al reiniciar)
+  type: "SQLITE" # Opciones: MYSQL, SQLITE
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "octopus"
+    username: "root"
+    password: ""
+    useSSL: false

@@ -1,0 +1,70 @@
+title: "<#00aaff>&lConfiguración (Pág 1)"
+rows: 5
+items:
+  "1":
+    material: "PLAYER_HEAD"
+    name: "&bOpciones de Perfil"
+    action: "[PAGE] settings_p1"
+  "2":
+    material: "BEACON"
+    name: "&bOpciones de Lobby"
+    action: "[PAGE] settings_p2"
+  "3":
+    material: "PAPER"
+    name: "&bOpciones de Chat"
+    action: "[PAGE] settings_p3"
+  "4":
+    material: "MAP"
+    name: "&bIdioma"
+    action: "[PAGE] settings_p4"
+
+  "20":
+    material: "APPLE"
+    name: "&cVer Vida de Jugadores"
+    lore:
+      - "&7Actualmente: %state_vida%"
+      - ""
+      - "&e► Haz clic para alternar"
+    action: "[TOGGLE] vida"
+  "21":
+    material: "FEATHER"
+    name: "&fVuelo en Lobby"
+    lore:
+      - "&7Actualmente: %state_vuelo%"
+      - ""
+      - "&e► Haz clic para alternar"
+    action: "[TOGGLE] vuelo"
+  "22":
+    material: "TEXTURE:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzNiYTExZTExYmQwOTRhODA1OGEzNGFjZTliZjNhMTk0MTkyMmRhYTc2ZmM1ZjIzOWUwOGJiZTJlNzZiNyJ9fX0="
+    name: "&cSolicitudes de Amistad"
+    lore:
+      - "&7Actualmente: %state_solicitudes%"
+      - ""
+      - "&e► Haz clic para cambiar"
+    action: "[CYCLE] solicitudes"
+  "23":
+    material: "TEXTURE:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGZhZmZiNzIyOWIzOGZlMDJhZmIyMzRhNzQwYTQ2M2QwNWMyMDg1NGQxZDM1NTkwODZmMDk0MGZlMjg4OWRlNiJ9fX0="
+    name: "&eSolicitudes de Party"
+    lore:
+      - "&7Actualmente: %state_party%"
+      - ""
+      - "&e► Haz clic para cambiar"
+    action: "[CYCLE] party"
+  "24":
+    material: "PLAYER_HEAD"
+    name: "&bPrivacidad del Perfil"
+    lore:
+      - "&7Actualmente: %state_privacidad_perfil%"
+      - ""
+      - "&e► Haz clic para cambiar"
+    action: "[CYCLE] perfil"
+  "40":
+    material: "BOOK"
+    name: "&cVolver al Perfil"
+    lore:
+      - "&7Guarda y regresa"
+    action: "[PAGE] profile"
+  "42":
+    material: "SUGAR_CANE"
+    name: "&aPágina Siguiente &7(2/4)"
+    action: "[PAGE] settings_p2"

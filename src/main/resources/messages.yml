@@ -1,0 +1,34 @@
+prefix: "&8[&bOctopusLobby&8] "
+no-permission: "&cNo tienes permisos para ejecutar este comando."
+reloaded: "&aConfiguraciones recargadas correctamente."
+spawn-set: "&aPunto de aparición principal establecido en tu ubicación actual."
+teleported-spawn: "&7Has sido teletransportado al lobby principal."
+falling-void: "&c¡Cuidado con el vacío!"
+out-of-bounds: "&cNo puedes alejarte más del punto de aparición."
+bungee-connecting: "&eConectando al servidor &b%server%&e..."
+bungee-failed: "&cHa ocurrido un error al intentar conectarte a &b%server%&c."
+invalid-args: "&cUso incorrecto del comando."
+gamemode-set: "&aModo de juego por defecto establecido a &e%gamemode%&a."
+radius-set: "&aRadio de protección establecido a &e%radius% &abloques."
+invalid-gamemode: "&cModo de juego inválido. Usa: SURVIVAL, CREATIVE, ADVENTURE o SPECTATOR."
+invalid-number: "&cPor favor, introduce un número válido."
+unknown-command: "&cComando desconocido. Usa &e/olobby &cpara ver la ayuda."
+
+# Mensaje de Bienvenida al entrar al Lobby
+# Soporta variables de PlaceholderAPI y %player%
+# Los enlaces (http://, https://) se vuelven clickeables automáticamente en el chat del jugador
+welcome-message:
+  - ""
+  - "&b&l¡Bienvenido a la Network, &f%player%&b&l!"
+  - ""
+  - "&e  &lTIENDA: &r&ntiendaservidor.com"
+  - "&9  &lDISCORD: &r&ndiscord.gg/servidor"
+  - "&b  &lX (TWITTER): &r&nx.com/servidor"
+  - ""
+  - "&7¡Disfruta tu estadía en el servidor!"
+  - ""
+
+# Mensaje Global que se enviará a todos al entrar o salir
+# Deja vacío ("") para desactivar el mensaje por completo
+global-join-message: "&8[&a+&8] <#A62ED1>%player%"
+global-quit-message: "&8[&c-&8] <#A62ED1>%player%"

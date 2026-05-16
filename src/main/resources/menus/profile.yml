@@ -1,0 +1,102 @@
+title: "<#00aaff>&lPerfil &8| &b%player%"
+rows: 6
+
+items:
+  # ─── Cabeza del jugador (centro visual) ───────────────────────────────────
+  "13":
+    material: "PLAYER_HEAD"
+    name: "&e&l%player%"
+    lore:
+      - ""
+      - "  &8▶ &7Rango:   %luckperms_prefix%"
+      - "  &8▶ &7Nivel:   &b%player_level%"
+      - "  &8▶ &7Dinero:  &a%vault_eco_balance_formatted%"
+      - ""
+      - "  &8▶ &7Kills:   &c%statistic_player_kills%"
+      - "  &8▶ &7Muertes: &c%statistic_deaths%"
+      - ""
+      - "  &8▶ &7Mundo:   &e%player_world%"
+      - ""
+
+  # ─── Acciones de Perfil ───────────────────────────────────────────────────
+  "28":
+    material: "PAPER"
+    name: "&a&lEstadísticas"
+    lore:
+      - "&7Consulta tus Kills, Victorias"
+      - "&7y más en todos los juegos."
+      - ""
+      - "&e► ¡Haz clic para ver!"
+    action: "[MENU] estadisticas"
+
+  "29":
+    material: "GOLD_NUGGET"
+    name: "&6&lLogros"
+    lore:
+      - "&7Mira los logros que has"
+      - "&7desbloqueado en la network."
+      - ""
+      - "&e► ¡Haz clic para ver!"
+    action: "[MENU] logros"
+
+  "30":
+    material: "DIAMOND"
+    name: "&b&lAmigos"
+    lore:
+      - "&7Administra tu lista de amigos."
+      - "&7Envía solicitudes y más."
+      - ""
+      - "&e► ¡Haz clic para abrir!"
+    action: "[FRIENDS]"
+
+  "31":
+    material: "COMPASS"
+    name: "&b&lConfiguración"
+    lore:
+      - "&7Ajusta tus preferencias de"
+      - "&7privacidad, chat y lobby."
+      - ""
+      - "&e► ¡Haz clic para abrir!"
+    action: "[PAGE] settings_p1"
+
+  "32":
+    material: "CHEST"
+    name: "&e&lRecompensas"
+    lore:
+      - "&7Reclama tus recompensas"
+      - "&7diarias y mensuales."
+      - ""
+      - "&e► ¡Haz clic para ver!"
+    action: "[COMMAND] recompensas"
+
+  "33":
+    material: "NAME_TAG"
+    name: "&d&lCosméticos"
+    lore:
+      - "&7Personaliza tu apariencia"
+      - "&7en los lobbys principales."
+      - ""
+      - "&e► ¡Haz clic para abrir!"
+    action: "[COMMAND] cosmeticos"
+
+  "34":
+    material: "IRON_CHESTPLATE"
+    name: "&6&lGrupos (Party)"
+    lore:
+      - "&7Administra tu grupo de juego."
+      - "&7Invita amigos o crea una party."
+      - ""
+      - "&8Comandos rápidos:"
+      - "  &e/party create &7- Crear party"
+      - "  &e/party invite &b<j> &7- Invitar"
+      - "  &e/party list &7- Ver miembros"
+      - ""
+      - "&e► ¡Haz clic para ver comandos!"
+    action: "[PARTY]"
+
+  "49":
+    material: "BOOK"
+    name: "&c&lCerrar Perfil"
+    lore:
+      - "&7Click para salir del menú."
+    action: "[CLOSE]"

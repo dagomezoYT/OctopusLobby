@@ -1,0 +1,30 @@
+
+> Task :compileJava
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+C:\Users\DANIEL GOMEZ\Desktop\Plugins\OctopusLobby\src\main\java\org\natth\octopusLobby\menus\InventoryBuilder.java:140: error: cannot find symbol
+        MaterialData matData;
+        ^
+  symbol:   class MaterialData
+  location: class InventoryBuilder
+C:\Users\DANIEL GOMEZ\Desktop\Plugins\OctopusLobby\src\main\java\org\natth\octopusLobby\listeners\HotbarManager.java:69: error: incompatible types: MaterialData cannot be converted to Material
+                Material mat = MaterialUtils.parse(matName);
+                                                  ^
+2 errors
+3 warnings
+
+> Task :compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 34s
+1 actionable task: 1 executed

@@ -1,0 +1,60 @@
+title: "<#00aaff>&lConfiguración (Pág 3)"
+rows: 5
+items:
+  "1":
+    material: "PLAYER_HEAD"
+    name: "&bOpciones de Perfil"
+    action: "[PAGE] settings_p1"
+  "2":
+    material: "BEACON"
+    name: "&bOpciones de Lobby"
+    action: "[PAGE] settings_p2"
+  "3":
+    material: "PAPER"
+    name: "&bOpciones de Chat"
+    action: "[PAGE] settings_p3"
+  "4":
+    material: "MAP"
+    name: "&bIdioma"
+    action: "[PAGE] settings_p4"
+
+  "20":
+    material: "BOOK"
+    name: "&cPrivacidad de Mensajes"
+    lore:
+      - "&7Quién puede ver tus mensajes públicos"
+      - "&7Actualmente: %state_privacidad_mensajes%"
+      - ""
+      - "&e► Haz clic para cambiar"
+    action: "[CYCLE] privacidad_mensajes"
+  "21":
+    material: "WRITABLE_BOOK"
+    name: "&eMensajes Privados (/msg)"
+    lore:
+      - "&7Quién puede enviarte privados"
+      - "&7Actualmente: %state_mensajes_privados%"
+      - ""
+      - "&e► Haz clic para cambiar"
+    action: "[CYCLE] mensajes_privados"
+  "22":
+    material: "NOTE_BLOCK"
+    name: "&aNotificaciones (Sonido)"
+    lore:
+      - "&7Actualmente: %state_notificaciones%"
+      - ""
+      - "&e► Haz clic para alternar"
+    action: "[TOGGLE] notificaciones"
+  "38":
+    material: "SUGAR_CANE"
+    name: "&cPágina Anterior &7(2/4)"
+    action: "[PAGE] settings_p2"
+  "40":
+    material: "BOOK"
+    name: "&cVolver al Perfil"
+    lore:
+      - "&7Guarda y regresa"
+    action: "[PAGE] profile"
+  "42":
+    material: "SUGAR_CANE"
+    name: "&aPágina Siguiente &7(4/4)"
+    action: "[PAGE] settings_p4"

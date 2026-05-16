@@ -1,0 +1,81 @@
+title: "<#00aaff>&lConfiguración (Pág 1)"
+rows: 5
+items:
+  "1":
+    material: "IRON_AXE"
+    name: "&e&lAjustes Generales"
+    lore:
+      - "&7Indicadores de Salud, Movimiento,"
+      - "&7Solicitudes, Privacidad del Perfil."
+      - ""
+      - "&a► Estás aquí"
+    action: ""
+  "2":
+    material: "SPAWNER"
+    name: "&e&lAjustes de Lobby"
+    lore:
+      - "&7Visibilidad, Vuelo, Montura y más."
+    action: "[PAGE] settings_p2"
+  "3":
+    material: "COMMAND_BLOCK"
+    name: "&e&lAjustes de Chat"
+    lore:
+      - "&7Privacidad de mensajes, notificaciones."
+    action: "[PAGE] settings_p3"
+  "4":
+    material: "BOOK"
+    name: "&e&lAjustes de Idioma"
+    lore:
+      - "&7Selecciona tu idioma preferido."
+    action: "[PAGE] settings_p4"
+
+  "20":
+    material: "APPLE"
+    name: "&cVer Vida de Jugadores"
+    lore:
+      - "&7Actualmente: %state_vida%"
+      - ""
+      - "&e► Haz clic para alternar"
+    action: "[TOGGLE] vida"
+  "21":
+    material: "FEATHER"
+    name: "&fVuelo en Lobby"
+    lore:
+      - "&7Actualmente: %state_vuelo%"
+      - ""
+      - "&e► Haz clic para alternar"
+    action: "[TOGGLE] vuelo"
+  "22":
+    material: "PAPER"
+    name: "&cSolicitudes de Amistad"
+    lore:
+      - "&7Actualmente: %state_solicitudes%"
+      - ""
+      - "&e► Haz clic para cambiar"
+    action: "[CYCLE] solicitudes"
+  "23":
+    material: "PAPER"
+    name: "&eSolicitudes de Party"
+    lore:
+      - "&7Actualmente: %state_party%"
+      - ""
+      - "&e► Haz clic para cambiar"
+    action: "[CYCLE] party"
+  "24":
+    material: "PLAYER_HEAD"
+    name: "&bPrivacidad del Perfil"
+    lore:
+      - "&7Actualmente: %state_privacidad_perfil%"
+      - ""
+      - "&e► Haz clic para cambiar"
+    action: "[CYCLE] perfil"
+  "40":
+    material: "BOOK"
+    name: "&cVolver al Perfil"
+    lore:
+      - "&7Guarda y regresa"
+    action: "[PAGE] profile"
+  "42":
+    material: "SUGAR_CANE"
+    name: "&aPágina Siguiente &7(2/4)"
+    action: "[PAGE] settings_p2"

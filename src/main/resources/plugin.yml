@@ -1,0 +1,15 @@
+name: OctopusLobby
+version: ${version}
+main: org.natth.octopusLobby.OctopusLobby
+
+description: Core Lobby Plugin for Octopus
+author: Natth
+softdepend: [PlaceholderAPI, HeadDatabase]
+commands:
+  octopuslobby:
+    description: Comandos principales de OctopusLobby
+    aliases: [olobby, lobbycore, ol]
+    permission: octopuslobby.admin
+  spawn:
+    description: Teletransporta al jugador al spawn
+

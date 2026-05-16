@@ -1,0 +1,156 @@
+title: "<#00aaff>&lLogros"
+rows: 6
+items:
+  "0":
+    material: "LIME_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "2":
+    material: "LIME_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "6":
+    material: "LIME_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "8":
+    material: "LIME_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+
+  "9":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "10":
+    material: "BOW"
+    name: "&a&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "13":
+    material: "BREAD"
+    name: "&a&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "16":
+    material: "GOLDEN_APPLE"
+    name: "&a&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "17":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+
+  "18":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "19":
+    material: "IRON_SWORD"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "22":
+    material: "DRAGON_EGG"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "25":
+    material: "GRASS_BLOCK"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "26":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+
+  "27":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "28":
+    material: "SPONGE"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "31":
+    material: "RED_BED"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "34":
+    material: "TNT"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "35":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+
+  "36":
+    material: "LIME_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "38":
+    material: "LIME_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "42":
+    material: "LIME_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "44":
+    material: "LIME_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+
+  "45":
+    material: "ORANGE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "46":
+    material: "ORANGE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "47":
+    material: "ORANGE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "48":
+    material: "ORANGE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "49":
+    material: "BOOK"
+    name: "&cCerrar"
+    lore:
+      - "&7Click para volver"
+    action: "[MENU] profile"
+  "50":
+    material: "ORANGE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "51":
+    material: "ORANGE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "52":
+    material: "ORANGE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "53":
+    material: "ORANGE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""

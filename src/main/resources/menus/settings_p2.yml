@@ -1,0 +1,99 @@
+title: "<#00aaff>&lConfiguración (Pág 2)"
+rows: 5
+items:
+  "1":
+    material: "IRON_AXE"
+    name: "&e&lAjustes Generales"
+    lore:
+      - "&7Edita tus ajustes generales en el servidor."
+      - "&7- Indicadores de Salud"
+      - "&7- Movimiento"
+      - "&7- Solicitudes de Amistad"
+      - "&7- Solicitudes de Party"
+      - "&7- Privacidad del Perfil"
+    action: "[PAGE] settings_p1"
+  "2":
+    material: "SPAWNER"
+    name: "&e&lAjustes de Lobby"
+    lore:
+      - "&7Edita tus ajustes de lobby."
+      - "&7- Auto AFK"
+      - "&7- Visibilidad de Jugadores"
+      - "&7- Mensaje al Unirte al Lobby"
+      - "&7- Jugador Vaquero"
+      - "&7- Ensordecer Sonidos de Jugadores"
+      - ""
+      - "&a► Estás aquí"
+    action: ""
+  "3":
+    material: "COMMAND_BLOCK"
+    name: "&e&lAjustes de Chat"
+    lore:
+      - "&7Edita tus ajustes de chat."
+      - "&7- Recibir Chat"
+      - "&7- Mensajes Privados"
+      - "&7- Notificaciones"
+    action: "[PAGE] settings_p3"
+  "4":
+    material: "BOOK"
+    name: "&e&lAjustes de Idioma"
+    lore:
+      - "&7Edita tus ajustes de idioma."
+    action: "[PAGE] settings_p4"
+
+  "20":
+    material: "FIREWORK_ROCKET"
+    name: "&6Efectos Especiales"
+    lore:
+      - "&7Proximamente"
+  "21":
+    material: "REDSTONE"
+    name: "&cColores de Rango"
+    lore:
+      - "&7Proximamente"
+  "22":
+    material: "BONE"
+    name: "&aMascotas"
+    lore:
+      - "&7Proximamente"
+  "23":
+    material: "PAPER"
+    name: "&eSilenciar Efectos"
+    lore:
+      - "&7Actualmente: %state_silencio%"
+      - ""
+      - "&e► Haz clic para alternar"
+    action: "[TOGGLE] silencio"
+  "24":
+    material: "VISIBILITY_DYE"
+    name: "&bVisibilidad de Jugadores"
+    lore:
+      - "&7Actualmente: %state_visibilidad%"
+      - ""
+      - "&e► Haz clic para cambiar"
+    action: "[CYCLE] visibilidad"
+  "25":
+    material: "SADDLE"
+    name: "&6Montura"
+    lore:
+      - "&7Permite que otros jugadores"
+      - "&7se monten en tu cabeza."
+      - ""
+      - "&7Actualmente: %state_montura%"
+      - ""
+      - "&e\u25ba Haz clic para alternar"
+    action: "[TOGGLE] montura"
+  "38":
+    material: "SUGAR_CANE"
+    name: "&cPágina Anterior &7(1/4)"
+    action: "[PAGE] settings_p1"
+  "40":
+    material: "BOOK"
+    name: "&cVolver al Perfil"
+    lore:
+      - "&7Guarda y regresa"
+    action: "[PAGE] profile"
+  "42":
+    material: "SUGAR_CANE"
+    name: "&aSiguiente Página &7(3/4)"
+    action: "[PAGE] settings_p3"

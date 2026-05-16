@@ -1,0 +1,119 @@
+title: "<#00aaff>&lSelector de Servidores"
+rows: 6
+title: "<#00aaff>&lSelector de Servidores"
+rows: 6
+items:
+  "12":
+    material: "BOW"
+    name: "&a&lJuegos del Hambre &c(En Mantenimiento)"
+    lore:
+      - "&7Lucha hasta el final."
+    action: ""
+  "13":
+    material: "BREAD"
+    name: "&a&lJuegos del Hambre"
+    lore:
+      - "&7Lucha por la supervivencia."
+      - ""
+      - "&e► ¡Haz clic para unirte a Solitario!"
+    action: "[BUNGEE] hungergames"
+  "19":
+    material: "JUKEBOX"
+    name: "&d&lPartida Aleatoria"
+    lore:
+      - "&7¡Únete rápidamente a una"
+      - "&7arena que esté por empezar!"
+      - ""
+      - "&e► ¡Haz clic para jugar!"
+    action: "[BUNGEE] random_hg"
+  "21":
+    material: "IRON_SWORD"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: ""
+  "22":
+    material: "RED_BED"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: ""
+  "23":
+    material: "GRASS_BLOCK"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: ""
+  "30":
+    material: "SPONGE"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: ""
+  "31":
+    material: "GOLDEN_APPLE"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: ""
+  "32":
+    material: "TNT"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: ""
+  "48":
+    material: "PLAYER_HEAD"
+    name: "&e&l%player%"
+    lore:
+      - "&5Nivel: &a%player_level%"
+      - "&5Rango: &a%vault_rankprefix%"
+      - "&5Puntos: &a%playerpoints_points%"
+      - "&5Asesinatos: &a%statistic_player_kills%"
+      - "&5Muertes: &a%statistic_deaths%"
+    action: "[MENU] profile"
+  "49":
+    material: "BOOK"
+    name: "&cCerrar"
+    lore:
+      - "&7Click para cerrar"
+    action: "[CLOSE]"
+  "50":
+    material: "SUNFLOWER"
+    name: "&bPuntos: &a%playerpoints_points%"
+    lore: []
+    action: ""
+
+  "14":
+    material: "DRAGON_EGG"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: ""
+  "17":
+    material: "TEXTURE:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RhOTQ0OWNlYTEyMTE5YzIyY2E1YjkzYzI4Y2JlOWRmMzE1MjFjYTE1OWE1ZWE1ZmFhNWZmYjVhMTc4MGY1NyJ9fX0="
+    name: "&9&lDiscord"
+    lore:
+      - "&7Únete a nuestro servidor"
+      - "&7de Discord para enterarte."
+      - ""
+      - "&e► ¡Haz clic para ver!"
+    action: "[MESSAGE] &9Discord: &fdiscord.gg/tu-servidor"
+  "26":
+    material: "TEXTURE:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlmNDMyYjViMjE2OGQwMTBjZjdiNDE3MjhlYmM3N2E4ODFjNGFjODEyNTliZjMxYWQ5MTU4ZjE0YjQyYjFkIn19fQ=="
+    name: "&6&lTienda"
+    lore:
+      - "&7Apoya al servidor"
+      - "&7comprando rangos."
+      - ""
+      - "&e► ¡Haz clic para ver!"
+    action: "[MESSAGE] &6Tienda: &ftienda.tu-servidor.com"
+  "35":
+    material: "TEXTURE:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTFiN2EwYzIxMGU2Y2RmNWEzNWZkODE5N2U2ZTI0YTAzODMxNWJiZTNiZGNkMWJjYzM2MzBiZjI2ZjU5ZWM1YyJ9fX0="
+    name: "&b&lTwitter / X"
+    lore:
+      - "&7Síguenos en redes sociales"
+      - "&7para no perderte nada."
+      - ""
+      - "&e► ¡Haz clic para ver!"
+    action: "[MESSAGE] &bTwitter: &f@tu-servidor"

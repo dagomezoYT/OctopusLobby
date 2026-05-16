@@ -1,0 +1,84 @@
+title: "<#00aaff>&lTienda Global"
+rows: 6
+items:
+  "13":
+    material: "BREAD"
+    name: "&a&lTienda de Juegos del Hambre"
+    lore:
+      - "&7Compra kits exclusivos y habilidades."
+      - ""
+      - "&e► ¡Haz clic para abrir la tienda!"
+    action: "[COMMAND] hg shop"
+  "15":
+    material: "EMERALD"
+    name: "&a&lRango VIP"
+    lore:
+      - "&7Adquiere ventajas increíbles en"
+      - "&7toda la network."
+      - ""
+      - "&e► ¡Obtén tu rango en nuestra tienda!"
+    action: "[COMMAND] buy"
+  "21":
+    material: "IRON_SWORD"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Tienda en desarrollo."
+    action: ""
+  "22":
+    material: "RED_BED"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Tienda en desarrollo."
+    action: ""
+  "23":
+    material: "GRASS_BLOCK"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Tienda en desarrollo."
+    action: ""
+  "30":
+    material: "SPONGE"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Tienda en desarrollo."
+    action: ""
+  "31":
+    material: "GOLDEN_APPLE"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Tienda en desarrollo."
+    action: ""
+  "32":
+    material: "TNT"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Tienda en desarrollo."
+    action: ""
+  "48":
+    material: "PLAYER_HEAD"
+    name: "&e&l%player%"
+    lore:
+      - "&5Nivel: &a%player_level%"
+      - "&5Rango: &a%vault_rankprefix%"
+      - "&5Puntos: &a%playerpoints_points%"
+      - "&5Asesinatos: &a%statistic_player_kills%"
+      - "&5Muertes: &a%statistic_deaths%"
+    action: "[MENU] profile"
+  "49":
+    material: "BOOK"
+    name: "&cCerrar"
+    lore:
+      - "&7Click para cerrar"
+    action: "[CLOSE]"
+  "50":
+    material: "SUNFLOWER"
+    name: "&bPuntos: &a%playerpoints_points%"
+    lore: []
+    action: ""
+
+  "14":
+    material: "DRAGON_EGG"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Tienda en desarrollo."
+    action: ""

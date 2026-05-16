@@ -1,0 +1,195 @@
+title: "&8▶ &b&lLobbies Principales"
+rows: 6
+items:
+  "10":
+    material: "PAPER"
+    name: "&aLobby Principal #1"
+    lore:
+      - "&7Conéctate al Lobby 1."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-1"
+  "11":
+    material: "PAPER"
+    name: "&aLobby Principal #2"
+    lore:
+      - "&7Conéctate al Lobby 2."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-2"
+  "12":
+    material: "PAPER"
+    name: "&aLobby Principal #3"
+    lore:
+      - "&7Conéctate al Lobby 3."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-3"
+  "13":
+    material: "PAPER"
+    name: "&aLobby Principal #4"
+    lore:
+      - "&7Conéctate al Lobby 4."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-4"
+  "14":
+    material: "PAPER"
+    name: "&aLobby Principal #5"
+    lore:
+      - "&7Conéctate al Lobby 5."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-5"
+  "15":
+    material: "PAPER"
+    name: "&aLobby Principal #6"
+    lore:
+      - "&7Conéctate al Lobby 6."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-6"
+  "16":
+    material: "PAPER"
+    name: "&aLobby Principal #7"
+    lore:
+      - "&7Conéctate al Lobby 7."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-7"
+
+  "19":
+    material: "PAPER"
+    name: "&aLobby Principal #8"
+    lore:
+      - "&7Conéctate al Lobby 8."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-8"
+  "20":
+    material: "PAPER"
+    name: "&aLobby Principal #9"
+    lore:
+      - "&7Conéctate al Lobby 9."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-9"
+  "21":
+    material: "PAPER"
+    name: "&aLobby Principal #10"
+    lore:
+      - "&7Conéctate al Lobby 10."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-10"
+  "22":
+    material: "PAPER"
+    name: "&aLobby Principal #11"
+    lore:
+      - "&7Conéctate al Lobby 11."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-11"
+  "23":
+    material: "PAPER"
+    name: "&aLobby Principal #12"
+    lore:
+      - "&7Conéctate al Lobby 12."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-12"
+  "24":
+    material: "PAPER"
+    name: "&aLobby Principal #13"
+    lore:
+      - "&7Conéctate al Lobby 13."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-13"
+  "25":
+    material: "PAPER"
+    name: "&aLobby Principal #14"
+    lore:
+      - "&7Conéctate al Lobby 14."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-14"
+
+  "28":
+    material: "PAPER"
+    name: "&aLobby Principal #15"
+    lore:
+      - "&7Conéctate al Lobby 15."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-15"
+  "29":
+    material: "PAPER"
+    name: "&aLobby Principal #16"
+    lore:
+      - "&7Conéctate al Lobby 16."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-16"
+  "30":
+    material: "PAPER"
+    name: "&aLobby Principal #17"
+    lore:
+      - "&7Conéctate al Lobby 17."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-17"
+  "31":
+    material: "PAPER"
+    name: "&aLobby Principal #18"
+    lore:
+      - "&7Conéctate al Lobby 18."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-18"
+  "32":
+    material: "PAPER"
+    name: "&aLobby Principal #19"
+    lore:
+      - "&7Conéctate al Lobby 19."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-19"
+  "33":
+    material: "PAPER"
+    name: "&aLobby Principal #20"
+    lore:
+      - "&7Conéctate al Lobby 20."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-20"
+  "34":
+    material: "PAPER"
+    name: "&aLobby Principal #21"
+    lore:
+      - "&7Conéctate al Lobby 21."
+      - ""
+      - "&e► ¡Haz clic para entrar!"
+    action: "[BUNGEE] lobby-21"
+
+  "48":
+    material: "PLAYER_HEAD"
+    name: "&e&l%player%"
+    lore:
+      - "&5Nivel: &a%player_level%"
+      - "&5Rango: &a%vault_rankprefix%"
+      - "&5Puntos: &a%playerpoints_points%"
+      - "&5Asesinatos: &a%statistic_player_kills%"
+      - "&5Muertes: &a%statistic_deaths%"
+    action: "[MENU] profile"
+  "49":
+    material: "BOOK"
+    name: "&cCerrar Menú"
+    lore:
+      - "&7Haz clic para cerrar"
+    action: "[CLOSE]"
+  "50":
+    material: "SUNFLOWER"
+    name: "&bPuntos: &a%playerpoints_points%"
+    lore: []
+    action: ""

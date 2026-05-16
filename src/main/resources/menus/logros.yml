@@ -1,0 +1,66 @@
+title: "<#00aaff>&lLogros"
+rows: 6
+items:
+  "10":
+    material: "BOW"
+    name: "&a&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "13":
+    material: "BREAD"
+    name: "&a&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "16":
+    material: "GOLDEN_APPLE"
+    name: "&a&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+
+  "19":
+    material: "IRON_SWORD"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "22":
+    material: "DRAGON_EGG"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "25":
+    material: "GRASS_BLOCK"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+
+  "28":
+    material: "SPONGE"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "31":
+    material: "RED_BED"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+  "34":
+    material: "TNT"
+    name: "&c&lPróximamente"
+    lore:
+      - "&7Modalidad en desarrollo."
+    action: "[COMMAND] "
+
+  "49":
+    material: "BOOK"
+    name: "&cCerrar"
+    lore:
+      - "&7Click para volver"
+    action: "[MENU] profile"

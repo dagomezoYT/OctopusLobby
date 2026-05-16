@@ -1,0 +1,216 @@
+title: "<#00aaff>&lPerfil &8| &b%player%"
+rows: 6
+
+items:
+  # ─── Cabeza del jugador (centro visual) ───────────────────────────────────
+  "13":
+    material: "PLAYER_HEAD"
+    name: "&e&l%player%"
+    lore:
+      - ""
+      - "  &8▶ &7Rango:   %luckperms_prefix%"
+      - "  &8▶ &7Nivel:   &b%player_level%"
+      - "  &8▶ &7Dinero:  &a%vault_eco_balance_formatted%"
+      - ""
+      - "  &8▶ &7Kills:   &c%statistic_player_kills%"
+      - "  &8▶ &7Muertes: &c%statistic_deaths%"
+      - ""
+      - "  &8▶ &7Mundo:   &e%player_world%"
+      - ""
+
+  # ─── Vidrio decorativo (bordes) — STAINED_GLASS_PANE funciona en 1.8-1.21 ─
+  "0":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "1":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "2":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "3":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "5":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "6":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "7":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "8":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "9":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "17":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "18":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "26":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "27":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "35":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "36":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "44":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "45":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "46":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "47":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "51":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "52":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "53":
+    material: "BLACK_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+
+  # ─── Separador horizontal entre secciones ────────────────────────────────
+  "19":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "20":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "21":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "22":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "23":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "24":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+  "25":
+    material: "PURPLE_STAINED_GLASS_PANE"
+    name: " "
+    action: ""
+
+  # ─── Acciones de Perfil ───────────────────────────────────────────────────
+  "28":
+    material: "PAPER"
+    name: "&a&lEstadísticas"
+    lore:
+      - "&7Consulta tus Kills, Victorias"
+      - "&7y más en todos los juegos."
+      - ""
+      - "&e► ¡Haz clic para ver!"
+    action: "[MENU] estadisticas"
+
+  "29":
+    material: "GOLD_NUGGET"
+    name: "&6&lLogros"
+    lore:
+      - "&7Mira los logros que has"
+      - "&7desbloqueado en la network."
+      - ""
+      - "&e► ¡Haz clic para ver!"
+    action: "[MENU] logros"
+
+  "30":
+    material: "REDSTONE"
+    name: "&d&lAmigos"
+    lore:
+      - "&7Administra tu lista de amigos."
+      - ""
+      - "&e► ¡Haz clic para ver!"
+    action: "[COMMAND] friends"
+
+  "31":
+    material: "COMPASS"
+    name: "&b&lConfiguración"
+    lore:
+      - "&7Ajusta tus preferencias de"
+      - "&7privacidad, chat y lobby."
+      - ""
+      - "&e► ¡Haz clic para abrir!"
+    action: "[PAGE] settings_p1"
+
+  "32":
+    material: "CHEST"
+    name: "&e&lRecompensas"
+    lore:
+      - "&7Reclama tus recompensas"
+      - "&7diarias y mensuales."
+      - ""
+      - "&e► ¡Haz clic para ver!"
+    action: "[COMMAND] recompensas"
+
+  "33":
+    material: "NAME_TAG"
+    name: "&d&lCosméticos"
+    lore:
+      - "&7Personaliza tu apariencia"
+      - "&7en los lobbys principales."
+      - ""
+      - "&e► ¡Haz clic para abrir!"
+    action: "[COMMAND] cosmeticos"
+
+  "34":
+    material: "IRON_CHESTPLATE"
+    name: "&b&lGrupos (Party)"
+    lore:
+      - "&7Administra tu grupo para jugar"
+      - "&7con amigos."
+      - ""
+      - "&e► ¡Haz clic para ver!"
+    action: "[COMMAND] party"
+
+  "49":
+    material: "BOOK"
+    name: "&c&lCerrar Perfil"
+    lore:
+      - "&7Click para salir del menú."
+    action: "[CLOSE]"

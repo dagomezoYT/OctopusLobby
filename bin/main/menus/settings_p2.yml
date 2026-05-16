@@ -1,0 +1,65 @@
+title: "<#00aaff>&lConfiguración (Pág 2)"
+rows: 5
+items:
+  "1":
+    material: "PLAYER_HEAD"
+    name: "&bOpciones de Perfil"
+    action: "[PAGE] settings_p1"
+  "2":
+    material: "BEACON"
+    name: "&bOpciones de Lobby"
+    action: "[PAGE] settings_p2"
+  "3":
+    material: "PAPER"
+    name: "&bOpciones de Chat"
+    action: "[PAGE] settings_p3"
+  "4":
+    material: "MAP"
+    name: "&bIdioma"
+    action: "[PAGE] settings_p4"
+
+  "20":
+    material: "FIREWORK_ROCKET"
+    name: "&6Efectos Especiales"
+    lore:
+      - "&7Proximamente"
+  "21":
+    material: "REDSTONE"
+    name: "&cColores de Rango"
+    lore:
+      - "&7Proximamente"
+  "22":
+    material: "TEXTURE:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGZlYjM5ZDcxZWY4ZTZhNDI2NDY1OTMzOTNhNTc1M2NlMjZhMWJlZTI3YmUxYzg0MDdmMjA5OWQ1YWMyMmRiNiJ9fX0="
+    name: "&aMascotas"
+    lore:
+      - "&7Proximamente"
+  "23":
+    material: "PAPER"
+    name: "&eSilenciar Efectos"
+    lore:
+      - "&7Actualmente: %state_silencio%"
+      - ""
+      - "&e► Haz clic para alternar"
+    action: "[TOGGLE] silencio"
+  "24":
+    material: "SADDLE"
+    name: "&bVisibilidad de Jugadores"
+    lore:
+      - "&7Actualmente: %state_visibilidad%"
+      - ""
+      - "&e► Haz clic para cambiar"
+    action: "[CYCLE] visibilidad"
+  "38":
+    material: "SUGAR_CANE"
+    name: "&cPágina Anterior &7(1/4)"
+    action: "[PAGE] settings_p1"
+  "40":
+    material: "BOOK"
+    name: "&cVolver al Perfil"
+    lore:
+      - "&7Guarda y regresa"
+    action: "[PAGE] profile"
+  "42":
+    material: "SUGAR_CANE"
+    name: "&aPágina Siguiente &7(3/4)"
+    action: "[PAGE] settings_p3"

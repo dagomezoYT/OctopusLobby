@@ -1,0 +1,33 @@
+# Gradle / Java
+.gradle/
+build/
+out/
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Archivos generados
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Archivos sensibles
+.env
+*.key
+*.pem
+local.properties

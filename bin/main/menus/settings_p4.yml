@@ -1,0 +1,47 @@
+title: "<#00aaff>&lConfiguración (Pág 4)"
+rows: 5
+items:
+  "1":
+    material: "PLAYER_HEAD"
+    name: "&bOpciones de Perfil"
+    action: "[PAGE] settings_p1"
+  "2":
+    material: "BEACON"
+    name: "&bOpciones de Lobby"
+    action: "[PAGE] settings_p2"
+  "3":
+    material: "PAPER"
+    name: "&bOpciones de Chat"
+    action: "[PAGE] settings_p3"
+  "4":
+    material: "MAP"
+    name: "&bIdioma"
+    action: "[PAGE] settings_p4"
+
+  "21":
+    material: "TEXTURE:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTNjNzlhNzhkZTVjYmVkYmQyMjEwMzZhNjRmNGM2ZWMzOTExOTYwZGUxNzZiZGJlNDliNGQ1MDFmNDFkZjMifX19"
+    name: "&aEspañol Latino"
+    lore:
+      - "&7Idioma actual: %lang%"
+      - ""
+      - "&e► Haz clic para seleccionar"
+    action: "[MESSAGE] &aHas seleccionado Español Latino."
+  "23":
+    material: "TEXTURE:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmNiYzMyY2IyNGQ1N2ZjZGMwMzFlODUxMjM1ZGEyZGFhZDNlMTkxNGI4NzA0M2JkMDEyNjMzZTZmMzJjNyJ9fX0="
+    name: "&cEnglish"
+    lore:
+      - "&7Current Language: %lang%"
+      - ""
+      - "&e► Click to select"
+    action: "[MESSAGE] &cYou have selected English."
+
+  "38":
+    material: "SUGAR_CANE"
+    name: "&cPágina Anterior &7(3/4)"
+    action: "[PAGE] settings_p3"
+  "40":
+    material: "BOOK"
+    name: "&cVolver al Perfil"
+    lore:
+      - "&7Guarda y regresa"
+    action: "[PAGE] profile"

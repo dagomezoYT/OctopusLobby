@@ -1,0 +1,48 @@
+items:
+  "0":
+    enabled: true
+    material: "COMPASS"
+    name: "<#ffaa00>&lBrújula de Servidores"
+    lore:
+      - "&7Haz clic derecho para abrir"
+      - "&7el selector de modalidades."
+    action: "[MENU] server_selector" # Esto buscará menus/server_selector.yml
+  "1":
+    enabled: true
+    material: "BOOK"
+    name: "&a&lTienda Global"
+    lore:
+      - "&7Explora rangos y ventajas."
+    action: "[MENU] global_shop"
+  "2":
+    enabled: true
+    material: "PLAYER_HEAD"
+    name: "&b&lPerfil &f(Haz clic)"
+    lore:
+      - "&7Revisa tus estadísticas"
+      - "&7y cosméticos."
+    action: "[MENU] profile"
+  "6":
+    enabled: true
+    material: "POPPY"
+    name: "&e&lVer el Loot"
+    lore:
+      - "&7Abre el menú"
+      - "&7para ver recompensas."
+    action: "[COMMAND] loot"
+  "7":
+    enabled: true
+    material: "WRITTEN_BOOK"
+    name: "&6&lReglas e Información"
+    lore:
+      - "&7Abre este libro para"
+      - "&7leer nuestras normativas."
+    action: "[BOOK] rules"
+  "8":
+    enabled: true
+    material: "NETHER_STAR"
+    name: "&b&lLobbies"
+    lore:
+      - "&7Conéctate a otro"
+      - "&7Lobby de la red."
+    action: "[MENU] lobbies"

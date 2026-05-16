@@ -1,0 +1,16 @@
+enabled: true
+update-ticks: 20 # 20 ticks = 1 segundo
+
+title: "<#00aaff>&lSquitCraft"
+
+lines:
+  - "  <#A62ED1>Usuario: &b%player%"
+  - "  &a👑 <#A62ED1>Rango: %luckperms_prefix%"
+  - "  &a🗡 <#A62ED1>Nivel: &b%player_level%"
+  - "  &a⭐ <#A62ED1>Dinero: &b%vault_eco_balance_formatted%"
+  - ""
+  - "  <#A62ED1>Lobby: &b%player_world%"
+  - "  <#A62ED1>Jugadores: &b%bungee_total%"
+  - ""
+  - "  &7%server_time_dd/MM/yyyy%"
+  - "  <#F58427>play.squitcraft.net"
